@@ -12,7 +12,7 @@ To Do<br>
 5. Wait for approval and check your merge
 
 
-If you are going to improve existing code
+If you are going to improve existing code<br>
 Then in Step 3, you must create a new branch
 
 [Go Back](https://github.com/shariqahmkhan/codesnippets/wiki)
