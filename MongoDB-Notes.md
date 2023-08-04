@@ -207,3 +207,7 @@ or
 4. To store the output of first syntax type use `<variable> : {<operator>:<$key>}`
 
 **Mentioned here in details**: https://www.mongodb.com/docs/manual/meta/aggregation-quick-reference/#std-label-aggregation-expressions
+
+
+References
+1. **Database commands:** https://www.mongodb.com/docs/manual/reference/command/
