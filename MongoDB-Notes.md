@@ -17,30 +17,35 @@ Database: A container for collections, holding multiple logically related collec
 **Hashed Index:** A special type of index that uses hashing to improve sharding performance for certain workloads.<br>
 
 ## Querying:
-Query: A command to retrieve data from a collection based on specified criteria, using the find() method.<br>
-Projection: Selecting specific fields to be returned in the query result using the projection parameter.<br>
-Aggregation Pipeline: A framework in MongoDB to process data records in a series of stages for complex data processing and transformations.<br>
-Cursor: A pointer to the result set of a query, allowing iteration over the documents returned.<br>
-Explain Plan: A query execution plan that shows how MongoDB plans to process a query and use indexes.<br>
-Write Operations: 19. Insert: Adding a new document or documents to a collection.<br>
-Update: Modifying existing documents in a collection.<br>
-Delete: Removing documents from a collection based on specified criteria.<br>
-Write Concern: The level of acknowledgment required from MongoDB for a write operation to be considered successful.<br>
-Upsert: A combination of update and insert, which updates a document if it exists or inserts it if it does not.<br>
-Advanced Concepts: 24. BSON: Binary representation of JSON-like documents used to store data in MongoDB.<br>
-Field Promotion: An optimization in WiredTiger storage engine to promote fields from out-of-line to in-line storage.<br>
-Covered Query: A query fulfilled using only the index, without accessing the actual documents.<br>
-Index Intersection: Using multiple single-field indexes to satisfy a compound index query.
-Aggregation Operators: Various operators used in the aggregation pipeline for data processing.
-Geospatial Queries: Queries that perform spatial calculations and search based on proximity to geographic coordinates.
-Scalability and Replication: 30. Sharding: Distributing data across multiple servers or shards to achieve horizontal scaling in MongoDB.
-Replica Set: A group of MongoDB servers maintaining the same data set for high availability.
-Failover: The automatic process of electing a new primary node in a replica set if the current primary becomes unavailable.
-Other Concepts: 33. JSON: Lightweight data interchange format used to represent data in a human-readable text format.
-FindOne: A method to retrieve a single document that matches the query criteria.
-Bulk Write: Executing multiple write operations (inserts, updates, deletes) in a single batch for better performance.
-Change Stream: Subscribing to real-time changes in a collection, allowing applications to react instantly to database changes.
+**Query:** A command to retrieve data from a collection based on specified criteria, using the find() method.<br>
+**Projection:** Selecting specific fields to be returned in the query result using the projection parameter.<br>
+**Aggregation Pipeline:** A framework in MongoDB to process data records in a series of stages for complex data processing and transformations.<br>
+**Cursor:** A pointer to the result set of a query, allowing iteration over the documents returned.<br>
+**Explain Plan:** A query execution plan that shows how MongoDB plans to process a query and use indexes.<br>
+**Write Operations:** 19. Insert: Adding a new document or documents to a collection.<br>
+**Update:** Modifying existing documents in a collection.<br>
+**Delete:** Removing documents from a collection based on specified criteria.<br>
+**Write Concern:** The level of acknowledgment required from MongoDB for a write operation to be considered successful.<br>
+**Upsert:** A combination of update and insert, which updates a document if it exists or inserts it if it does not.<br>
 
+## Advanced Concepts:
+**BSON:** Binary representation of JSON-like documents used to store data in MongoDB.<br>
+**Field Promotion:** An optimization in WiredTiger storage engine to promote fields from out-of-line to in-line storage.<br>
+**Covered Query:** A query fulfilled using only the index, without accessing the actual documents.<br>
+**Index Intersection:** Using multiple single-field indexes to satisfy a compound index query.<br>
+**Aggregation Operators:** Various operators used in the aggregation pipeline for data processing.<br>
+**Geospatial Queries:** Queries that perform spatial calculations and search based on proximity to geographic coordinates.<br>
+
+## Scalability and Replication:
+**Sharding:** Distributing data across multiple servers or shards to achieve horizontal scaling in MongoDB.<br>
+**Replica Set:** A group of MongoDB servers maintaining the same data set for high availability.<br>
+**Failover:** The automatic process of electing a new primary node in a replica set if the current primary becomes unavailable.<br>
+
+## Other Concepts:
+**JSON:** Lightweight data interchange format used to represent data in a human-readable text format.<br>
+**FindOne:** A method to retrieve a single document that matches the query criteria.<br>
+**Bulk Write:** Executing multiple write operations (inserts, updates, deletes) in a single batch for better performance.<br>
+**Change Stream:** Subscribing to real-time changes in a collection, allowing applications to react instantly to database changes.<br>
 
 Distributed vs sharded: a sharded and distributed deployment allows the database to handle big data, improve performance, and maintain high availability.
 Sharding is a means to achieve distribution, but not all distributed deployments necessarily employ sharding. Distributed deployments can utilize other techniques such as replication, where data is replicated across multiple nodes for fault tolerance and availability. Sharding specifically focuses on partitioning data to distribute the workload among multiple nodes.
