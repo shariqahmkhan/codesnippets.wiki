@@ -52,10 +52,10 @@ A Sharded and distributed deployment allows the database to handle big data, imp
 Sharding is a means to achieve distribution, but not all distributed deployments necessarily employ sharding. Distributed deployments can utilize other techniques such as replication, where data is replicated across multiple nodes for fault tolerance and availability. Sharding specifically focuses on partitioning data to distribute the workload among multiple nodes.
 When a database has both sharded and distributed deployment models, it means that the data is divided into smaller pieces called shards, and these shards are distributed across multiple servers or nodes.
 
-Sharding: The data in the database is split into smaller parts called shards. Each shard contains a portion of the data. 
-_**Think of it like dividing a large puzzle into smaller pieces.**_
-Distributed: The shards are spread across multiple servers or nodes. Each server holds one or more shards. 
-_**It's like distributing the puzzle pieces across different people.**_
+Sharding: The data in the database is split into smaller parts called shards. Each shard contains a portion of the data. <br>
+_**Think of it like dividing a large puzzle into smaller pieces.**_ <br>
+Distributed: The shards are spread across multiple servers or nodes. Each server holds one or more shards. <br>
+_**It's like distributing the puzzle pieces across different people.**_<br>
 
 
 
@@ -63,14 +63,13 @@ Differences
 SQL vs NoSQL
 
 
-Queries vs Aggregation
+## Queries vs Aggregation
+**Queries** in MongoDB are primarily used to retrieve documents from a collection based on specific criteria. They allow you to specify filtering conditions using query operators, such as $eq, $gt, $lt, and more. With queries, you can retrieve individual documents or a subset of documents that match the specified criteria. Queries are simple and straightforward, focusing on document selection and retrieval. In MongoDB, queries are similar to the "SELECT" statement in SQL.<br>
 
-Queries in MongoDB are primarily used to retrieve documents from a collection based on specific criteria. They allow you to specify filtering conditions using query operators, such as $eq, $gt, $lt, and more. With queries, you can retrieve individual documents or a subset of documents that match the specified criteria. Queries are simple and straightforward, focusing on document selection and retrieval. In MongoDB, queries are similar to the "SELECT" statement in SQL.
+**Aggregation pipelines** provide a more advanced and flexible way to process and transform data. Aggregation pipelines allow you to perform complex data manipulations and analytics by combining multiple stages of operation
+In MongoDB's aggregation pipeline, you can specify multiple stages where each stage represents a step in the data processing. Each stage can perform operations like filtering, grouping, projecting specific fields, sorting, and applying aggregate functions. These stages are similar to SQL's GROUP BY, WHERE, SELECT, and ORDER BY clauses.<br>
 
-Aggregation pipelines provide a more advanced and flexible way to process and transform data. Aggregation pipelines allow you to perform complex data manipulations and analytics by combining multiple stages of operation
-In MongoDB's aggregation pipeline, you can specify multiple stages where each stage represents a step in the data processing. Each stage can perform operations like filtering, grouping, projecting specific fields, sorting, and applying aggregate functions. These stages are similar to SQL's GROUP BY, WHERE, SELECT, and ORDER BY clauses.
-
-queries focus on document selection and retrieval, while aggregation pipelines enable complex data processing, transformations, and analytics.
+_Queries focus on document selection and retrieval, while aggregation pipelines enable complex data processing, transformations, and analytics._
 
 
 Important Notes:
@@ -91,7 +90,7 @@ Now insert. Collection.insert_one(docu)
 
 from pymongo import MongoClient
 
-Client = 
+Client = MongoClient("<ConnectionString>")
 
 
 
@@ -99,6 +98,7 @@ Troubleshoot
 
 If everything seems ok, check if you are sending same id if so, delete or replace
 
+**Sample Queries**
 Movies Released Between Two Years:
 db.movies.find({
   year: { $gte: 2018, $lte: 2022 }
