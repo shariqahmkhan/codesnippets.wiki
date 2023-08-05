@@ -1,35 +1,35 @@
 Glossary (reference & help ChatGPT)
-# Database Basics:
-Document: A basic unit of data in MongoDB, represented as a JSON-like BSON object, containing field-value pairs.
-Collection: A group of MongoDB documents, similar to a table in a relational database but with a dynamic schema.
-Database: A container for collections, holding multiple logically related collections.
+## Database Basics:<br>
+Document: A basic unit of data in MongoDB, represented as a JSON-like BSON object, containing field-value pairs.<br>
+Collection: A group of MongoDB documents, similar to a table in a relational database but with a dynamic schema.<br>
+Database: A container for collections, holding multiple logically related collections.<br>
 
-Indexes: 
-Index: A data structure that improves the speed of data retrieval operations on a database.
-Compound Index: An index that includes multiple fields from the same document to optimize queries involving sorting, filtering, or searching based on multiple fields.
-**Multikey Index**: An index that includes fields that hold arrays, allowing efficient querying of array elements.
-**Text Index:** A special type of index for full-text search queries on text fields.
-Geospatial Index: An index for efficient searching based on geographic coordinates.
-Collation: Specifying language-specific rules for string comparison in queries.
-TTL (Time-to-Live): Automatically removes documents from a collection after a specified period, based on a timestamp field.
-Sparse Index: An index that only includes documents that have the indexed field, ignoring documents without the field.
-Unique Index: Ensures that indexed fields contain unique values, preventing duplicate entries.
-Hashed Index: A special type of index that uses hashing to improve sharding performance for certain workloads.
+## Indexes: <br>
+**Index:** A data structure that improves the speed of data retrieval operations on a database.<br>
+**Compound Index:** An index that includes multiple fields from the same document to optimize queries involving sorting, filtering, or searching based on multiple fields.<br>
+**Multikey Index**: An index that includes fields that hold arrays, allowing efficient querying of array elements.<br>
+**Text Index:** A special type of index for full-text search queries on text fields.<br>
+**Geospatial Index:** An index for efficient searching based on geographic coordinates.<br>
+**Collation:** Specifying language-specific rules for string comparison in queries.<br>
+**TTL (Time-to-Live):** Automatically removes documents from a collection after a specified period, based on a timestamp field.<br>
+**Sparse Index:** An index that only includes documents that have the indexed field, ignoring documents without the field.<br>
+**Unique Index:** Ensures that indexed fields contain unique values, preventing duplicate entries.<br>
+**Hashed Index:** A special type of index that uses hashing to improve sharding performance for certain workloads.<br>
 
-# Querying:
-Query: A command to retrieve data from a collection based on specified criteria, using the find() method.
-Projection: Selecting specific fields to be returned in the query result using the projection parameter.
-Aggregation Pipeline: A framework in MongoDB to process data records in a series of stages for complex data processing and transformations.
-Cursor: A pointer to the result set of a query, allowing iteration over the documents returned.
-Explain Plan: A query execution plan that shows how MongoDB plans to process a query and use indexes.
-Write Operations: 19. Insert: Adding a new document or documents to a collection.
-Update: Modifying existing documents in a collection.
-Delete: Removing documents from a collection based on specified criteria.
-Write Concern: The level of acknowledgment required from MongoDB for a write operation to be considered successful.
-Upsert: A combination of update and insert, which updates a document if it exists or inserts it if it does not.
-Advanced Concepts: 24. BSON: Binary representation of JSON-like documents used to store data in MongoDB.
-Field Promotion: An optimization in WiredTiger storage engine to promote fields from out-of-line to in-line storage.
-Covered Query: A query fulfilled using only the index, without accessing the actual documents.
+## Querying:
+Query: A command to retrieve data from a collection based on specified criteria, using the find() method.<br>
+Projection: Selecting specific fields to be returned in the query result using the projection parameter.<br>
+Aggregation Pipeline: A framework in MongoDB to process data records in a series of stages for complex data processing and transformations.<br>
+Cursor: A pointer to the result set of a query, allowing iteration over the documents returned.<br>
+Explain Plan: A query execution plan that shows how MongoDB plans to process a query and use indexes.<br>
+Write Operations: 19. Insert: Adding a new document or documents to a collection.<br>
+Update: Modifying existing documents in a collection.<br>
+Delete: Removing documents from a collection based on specified criteria.<br>
+Write Concern: The level of acknowledgment required from MongoDB for a write operation to be considered successful.<br>
+Upsert: A combination of update and insert, which updates a document if it exists or inserts it if it does not.<br>
+Advanced Concepts: 24. BSON: Binary representation of JSON-like documents used to store data in MongoDB.<br>
+Field Promotion: An optimization in WiredTiger storage engine to promote fields from out-of-line to in-line storage.<br>
+Covered Query: A query fulfilled using only the index, without accessing the actual documents.<br>
 Index Intersection: Using multiple single-field indexes to satisfy a compound index query.
 Aggregation Operators: Various operators used in the aggregation pipeline for data processing.
 Geospatial Queries: Queries that perform spatial calculations and search based on proximity to geographic coordinates.
