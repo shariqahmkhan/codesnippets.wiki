@@ -1,8 +1,8 @@
 Glossary (reference & help ChatGPT)
 ## Database Basics:<br>
-Document: A basic unit of data in MongoDB, represented as a JSON-like BSON object, containing field-value pairs.<br>
-Collection: A group of MongoDB documents, similar to a table in a relational database but with a dynamic schema.<br>
-Database: A container for collections, holding multiple logically related collections.<br>
+**Document:** A basic unit of data in MongoDB, represented as a JSON-like BSON object, containing field-value pairs.<br>
+**Collection:** A group of MongoDB documents, similar to a table in a relational database but with a dynamic schema.<br>
+**Database:** A container for collections, holding multiple logically related collections.<br>
 
 ## Indexes: <br>
 **Index:** A data structure that improves the speed of data retrieval operations on a database.<br>
@@ -47,11 +47,15 @@ Database: A container for collections, holding multiple logically related collec
 **Bulk Write:** Executing multiple write operations (inserts, updates, deletes) in a single batch for better performance.<br>
 **Change Stream:** Subscribing to real-time changes in a collection, allowing applications to react instantly to database changes.<br>
 
-Distributed vs sharded: a sharded and distributed deployment allows the database to handle big data, improve performance, and maintain high availability.
+Distributed vs Sharded: 
+A Sharded and distributed deployment allows the database to handle big data, improve performance, and maintain high availability.
 Sharding is a means to achieve distribution, but not all distributed deployments necessarily employ sharding. Distributed deployments can utilize other techniques such as replication, where data is replicated across multiple nodes for fault tolerance and availability. Sharding specifically focuses on partitioning data to distribute the workload among multiple nodes.
 When a database has both sharded and distributed deployment models, it means that the data is divided into smaller pieces called shards, and these shards are distributed across multiple servers or nodes.
-Sharding: The data in the database is split into smaller parts called shards. Each shard contains a portion of the data. Think of it like dividing a large puzzle into smaller pieces.
-Distributed: The shards are spread across multiple servers or nodes. Each server holds one or more shards. It's like distributing the puzzle pieces across different people.
+
+Sharding: The data in the database is split into smaller parts called shards. Each shard contains a portion of the data. 
+_**Think of it like dividing a large puzzle into smaller pieces.**_
+Distributed: The shards are spread across multiple servers or nodes. Each server holds one or more shards. 
+_**It's like distributing the puzzle pieces across different people.**_
 
 
 
