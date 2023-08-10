@@ -1,0 +1,33 @@
+JSON Schema provides various attributes that you can use to define the structure, format, and validation rules for JSON data. Here are some of the most commonly used schema attributes:
+
+    type: Specifies the data type of a JSON value. Common types include "string", "number", "integer", "boolean", "object", and "array".
+
+    properties: Defines the expected properties and their schemas for an object. Each property is specified as a key-value pair, where the key is the property name and the value is the schema definition.
+
+    required: Lists the properties that must be present in an object. It's an array of strings representing required property names.
+
+    additionalProperties: Specifies whether additional properties beyond those defined in properties are allowed in an object.
+
+    items: Defines the schema for array items. It can be a single schema or an array of schemas, specifying the schema for each position in the array.
+
+    minimum, maximum, exclusiveMinimum, exclusiveMaximum: Define numeric range constraints for numbers or integers.
+
+    minLength, maxLength: Specify minimum and maximum string lengths.
+
+    enum: Lists acceptable values for a property.
+
+    format: Specifies a format that a string property should adhere to (e.g., "date", "email", "uri").
+
+    pattern: Defines a regular expression pattern that a string property should match.
+
+    dependencies: Specifies dependencies between properties, ensuring that certain properties are present when others are present.
+
+    oneOf, allOf, anyOf: Define multiple schema alternatives. oneOf requires that exactly one schema is valid, allOf requires that all schemas are valid, and anyOf requires that at least one schema is valid.
+
+    not: Specifies a schema that must not be valid for a property.
+
+    default: Provides a default value for a property if it's missing.
+
+    title, description: Provide human-readable descriptions for the schema.
+
+    $ref: Allows referencing another schema by its URL or local reference.
