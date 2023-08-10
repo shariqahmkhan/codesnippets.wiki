@@ -1,3 +1,4 @@
+# JSON Schema
 JSON Schema provides various attributes that you can use to define the structure, format, and validation rules for JSON data. Here are some of the most commonly used schema attributes:
 
     type: Specifies the data type of a JSON value. Common types include "string", "number", "integer", "boolean", "object", and "array".
@@ -31,3 +32,30 @@ JSON Schema provides various attributes that you can use to define the structure
     title, description: Provide human-readable descriptions for the schema.
 
     $ref: Allows referencing another schema by its URL or local reference.
+
+# AVRO SCHEMA
+    type: Specifies the data type of the field, which can be one of the Avro primitive types (null, boolean, int, long, float, double, bytes, string) or complex types (record, enum, array, map, union, fixed).
+
+    name: Specifies the name of the field or data type.
+
+    namespace: Specifies the namespace for the field or data type.
+
+    aliases: Defines an array of alternate names for a field or data type.
+
+    fields: Defines an array of fields for a record data type.
+
+    items: Specifies the data type of the elements in an array or map.
+
+    symbols: Defines an array of symbols for an enum data type.
+
+    size: Specifies the size of a fixed data type.
+
+    default: Specifies a default value for a field.
+
+    order: Defines the sort order for a bytes or string data type. Can be "ascending", "descending", or "ignore".
+
+    logicalType: Specifies a logical type for a field, which can provide additional semantic meaning (e.g., "timestamp-millis").
+
+    doc: Provides human-readable documentation for a field or data type.
+
+    properties: Allows adding custom metadata to a field or data type.
