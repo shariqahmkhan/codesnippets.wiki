@@ -33,7 +33,9 @@ JSON Schema provides various attributes that you can use to define the structure
 
     $ref: Allows referencing another schema by its URL or local reference.
 
-# AVRO SCHEMA
+# AVRO
+pip install avro (python 3)
+## AVRO SCHEMA
     type: Specifies the data type of the field, which can be one of the Avro primitive types (null, boolean, int, long, float, double, bytes, string) or complex types (record, enum, array, map, union, fixed).
 
     name: Specifies the name of the field or data type.
@@ -61,7 +63,7 @@ JSON Schema provides various attributes that you can use to define the structure
     properties: Allows adding custom metadata to a field or data type.
 
 ## AVRO important methods
-    avro.schema.Parse(schema_json): Parses a JSON-formatted Avro schema and returns an Avro schema object. This method is used to create an Avro schema from a JSON string.
+    avro.schema.parse(schema_json): Parses a JSON-formatted Avro schema and returns an Avro schema object. This method is used to create an Avro schema from a JSON string.
 
     avro.io.DatumWriter(schema): Creates a writer for Avro data using a specified schema. This class is used to serialize data into Avro format.
 
