@@ -59,3 +59,20 @@ JSON Schema provides various attributes that you can use to define the structure
     doc: Provides human-readable documentation for a field or data type.
 
     properties: Allows adding custom metadata to a field or data type.
+
+## AVRO important methods
+    avro.schema.Parse(schema_json): Parses a JSON-formatted Avro schema and returns an Avro schema object. This method is used to create an Avro schema from a JSON string.
+
+    avro.io.DatumWriter(schema): Creates a writer for Avro data using a specified schema. This class is used to serialize data into Avro format.
+
+    avro.io.DatumReader(schema): Creates a reader for Avro data using a specified schema. This class is used to deserialize Avro data.
+
+    avro.datafile.DataFileReader(file, reader): Creates a reader for Avro data files. It reads and deserializes Avro data from a file.
+
+    avro.datafile.DataFileWriter(file, writer, schema): Creates a writer for Avro data files. It serializes and writes Avro data to a file.
+
+    avro.io.BinaryEncoder(writer): Creates a binary encoder for serializing Avro data. It writes binary-encoded data to the specified output stream.
+
+    avro.io.BinaryDecoder(reader): Creates a binary decoder for deserializing Avro data. It reads and decodes binary data from the specified input stream.
+
+    avro.io.validate(schema, datum): Validates whether the given data conforms to the specified schema. Returns True if valid, False otherwise.
